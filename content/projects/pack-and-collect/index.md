@@ -3,11 +3,12 @@ title: "Pack & Collect — Circular Student Equipment Rental Venture"
 slug: "pack-and-collect"
 date: "2026-12-07"
 category: "Entrepreneurship, Circular Economy & Financial Modeling"
-role: "Co-Founder & Financial / Operations Lead"
-institution: "Haute École EPHEC (Brussels)"
+role: "Co-Founder — Financial Modeling, Unit Economics & Web Prototype"
+institution: "Haute École EPHEC (Brussels) — ERA 116 & ERA 104"
+team: "Aisien Solovev, Loris Triolo, José Alejandro Gavilán, William Gustav Buch Rühne, Thivyadharshini Vallattane, Andreas Auer"
 liveDemo: "https://pack-and-collect.vercel.app"
-tags: ["Circular Economy", "Financial Modeling", "Unit Economics", "Go-To-Market", "E-Commerce"]
-summary: "Circular household kit rental service for international and Erasmus students in Brussels (SDG 11 & SDG 12). Includes full business plan, 16-tab hub.brussels 3-year financial model, and 35-slide pitch deck."
+tags: ["Circular Economy", "Financial Modeling", "Unit Economics", "Go-To-Market", "Next.js"]
+summary: "Circular household kit rental service for international and Erasmus students in Brussels (SDG 11 & SDG 12). Includes full business plan, 16-tab hub.brussels 3-year financial model, live booking prototype, and 35-slide pitch deck."
 downloads:
   - title: "Master Venture & Strategic Marketing Report"
     file: "/projects/pack-and-collect/pack-and-collect-master-venture-report.docx"
@@ -36,14 +37,41 @@ downloads:
     description: "35-slide presentation (16 core pitch slides + 19 data-backed Q&A backup slides) covering the student move-in problem, validation funnel, European competitor benchmarking, closed-loop operations, and 3-year financial trajectory."
 ---
 
-# Pack & Collect — Circular Student Equipment Rental Venture
-
 **"Move in, get set up, move out — without buying the basics."**  
-Live Booking Prototype: [pack-and-collect.vercel.app](https://pack-and-collect.vercel.app)
+**Live Booking Prototype:** [pack-and-collect.vercel.app](https://pack-and-collect.vercel.app)
 
-Pack & Collect is a circular e-commerce rental venture designed for international and Erasmus students arriving in Brussels for single-semester stays (4–6 months). Instead of buying cheap kitchenware, bedding, bath textiles, and cleaning tools only to discard them upon departure, students book modular packages online, receive doorstep delivery in reusable crates, and have equipment collected, thermally sanitized ($\ge 60^\circ\text{C}$), and redeployed across successive cohorts (UN **SDG 12** & **SDG 11**).
+Pack & Collect is a circular e-commerce rental venture designed for international and Erasmus students arriving in Brussels for single-semester stays (4–6 months). Instead of buying cheap kitchenware, bedding, bath textiles, and cleaning tools only to discard them upon departure, students book modular packages online (€32–€79/semester, or €189 for the Complete Bundle), receive doorstep delivery in reusable crates, and have equipment collected, thermally sanitized ($\ge 60^\circ\text{C}$), and redeployed across successive cohorts (UN **SDG 12** & **SDG 11**).
 
-* **Financial Highlights (2027–2029):** +37% revenue growth (€40,348 to €55,232), 92.9% gross margin, positive Year 1 EBITDA (€13,564; 33.6% margin rising to 42.6%), −14-day cash conversion cycle, zero overdraft across all 36 months, and net profitability in Year 3.
+![Pack & Collect Circular Operating Loop & Unit Economics Architecture](/projects/pack-and-collect-circular-architecture.png)
+
+---
+
+## My Role & Key Contributions
+
+Developed with a six-member international founding team at Haute École EPHEC (Brussels), my primary ownership focused on quantitative modeling, operational architecture, and digital prototyping:
+
+* **3-Year Financial Modeling (`hub.brussels` Framework):** Built the 16-tab financial workbook forecasting monthly seasonality (59% of Year 1 revenue in September), 2-year straight-line fleet depreciation, quarterly Belgian VAT recovery, and 36-month cash flow resilience.
+* **Unit Economics & Capital Structuring:** Modeled kit-level CapEx payback (**0.7–1.2 rentals**), negative working-capital dynamics (**−13.8 to −14.5 day** cash conversion cycle), and a **€77,500** blended financing structure combining 71% paid-up equity with a 0% *Funds For Good* social-impact loan.
+* **Empirical Validation & GTM Funnel:** Co-designed and analyzed primary market research (**$n = 35$ quantitative survey** and **$12$ semi-structured interviews** across 8 nationalities), translating willingness-to-pay and hygiene findings into a 50/50 split-payment checkout and certified $\ge 60^\circ\text{C}$ laundering workflow.
+* **Interactive Web Prototype:** Built and deployed the live customer booking demo at [pack-and-collect.vercel.app](https://pack-and-collect.vercel.app).
+
+---
+
+## Financial Viability Snapshot (2027–2029)
+
+![Pack & Collect Three-Year Financial Viability & Cash Resilience](/projects/pack-and-collect-financial-dashboard.png)
+
+| Financial & Operational Metric (Excl. VAT) | 2027 (Year 1) | 2028 (Year 2) | 2029 (Year 3) |
+| :--- | :---: | :---: | :---: |
+| **Unique Customers / Total Units Sold** | 260 / 920 | 304 / 1,076 | 356 / 1,259 |
+| **Revenue (€)** | **€40,348** | **€47,207** | **€55,232** |
+| **Gross Profit (€ / Margin)** | €37,491 (92.9%) | €43,864 (92.9%) | €51,321 (92.9%) |
+| **EBITDA (€ / Margin)** | **€13,564 (33.6%)** | **€17,477 (37.0%)** | **€23,516 (42.6%)** |
+| **Net Profit After Tax (€)** | −€2,259 | −€206 | **+€889** |
+| **Operating Cash Flow (€)** | €26,927 | €19,311 | €25,704 |
+| **Year-End Cash (incl. Refundable Deposits)** | **€32,594** | **€58,725** | **€61,932** |
+| **Lowest Month-End Cash Floor (€)** | €3,493 (Jan '27) | €26,508 (Jul '28) | €19,779 (Jan '29) |
+| **Cash Conversion Cycle / Overdraft Used** | −13.8 days / €0 | −14.5 days / €0 | −14.2 days / €0 |
 
 ---
 
