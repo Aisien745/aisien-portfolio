@@ -1,7 +1,5 @@
 // ─────────────────────────────────────────────────────────────
 // ALL SITE CONTENT LIVES HERE. Edit this file, the pages update.
-// Items marked "EDIT" are placeholders: replace with your real notes
-// and results.
 // ─────────────────────────────────────────────────────────────
 
 export const profile = {
@@ -35,41 +33,114 @@ export const journey = [
     title: "Strategy & Execution",
     text: "Consulting case teardowns, BPMN process reengineering, and international venture design—turning ambiguity into defensible recommendations.",
   },
-]; 
+];
+
+// ── Projects ─────────────────────────────────────────────────
+export type ProjectFile = {
+  title: string;
+  format: "DOCX" | "XLSX" | "PPTX" | "PDF";
+  size: string;
+  description: string;
+  fileUrl: string;
+};
 
 export type Project = {
+  slug?: string;
   name: string;
   group: string;
   area: "Analytics" | "Engineering" | "Management" | "Strategy" | "Operations";
   blurb: string;
-  takeaway?: string; // optional: one line you want to remember
+  takeaway?: string;
   code?: string;
   ects?: number;
+  liveUrl?: string;
+  files?: ProjectFile[];
 };
 
 export const projects: Project[] = [
-  { 
-    name: "Business Process Analysis", 
-    group: "Operational Analytics & Systems", 
-    area: "Operations", 
-    blurb: "Diagnosing problem fields, process bottlenecks, and operational inefficiencies across retail, hospitality, and manufacturing sectors using BPMN and factor mapping." 
+  {
+    slug: "pack-and-collect",
+    name: "Pack & Collect — Circular Student Equipment Rental Venture",
+    group: "Venture Design & Financial Modeling",
+    area: "Strategy",
+    code: "ERA 116 / 104",
+    blurb:
+      "Circular e-commerce rental venture supplying reusable kitchen, bedroom, bathroom, and cleaning kits to international and Erasmus students in Brussels (SDG 11 & SDG 12). Validated through primary student research (n=35 survey, 12 interviews) and backed by a 3-year hub.brussels financial plan (+37% revenue growth, 92.9% gross margin, Year 1 EBITDA €13,564, −14-day cash conversion cycle, and Year 3 net break-even).",
+    takeaway:
+      "Capitalizing rental kits as fixed assets (0.7–1.2 rentals CapEx payback) paired with prepaid/split delivery payments generates a −14-day cash conversion cycle and zero-overdraft liquidity across all 36 months.",
+    liveUrl: "https://pack-and-collect.vercel.app",
+    files: [
+      {
+        title: "Master Venture & Strategic Marketing Report",
+        format: "DOCX",
+        size: "12.5 MB",
+        description:
+          "Complete EPHEC ERA 116 business plan covering Brussels student market sizing (137,010 students), empirical survey (n=35) and interview (n=12) validation, PESTEL, Porter's Five Forces, SWOT, 7Ps marketing mix, BPMN 2.0 customer journey, and ≥60°C sanitization logistics.",
+        fileUrl: "/projects/pack-and-collect/pack-and-collect-master-venture-report.docx",
+      },
+      {
+        title: "3-Year Financial Model Workbook (2027–2029)",
+        format: "XLSX",
+        size: "471 KB",
+        description:
+          "Dynamic 16-sheet hub.brussels financial model featuring 36-month cash flow projections, annual P&L and balance sheets, 2-year straight-line fleet depreciation schedules, loan amortization tables, quarterly Belgian VAT recovery, and automated KPI ratios.",
+        fileUrl: "/projects/pack-and-collect/pack-and-collect-financial-model-2027-2029.xlsx",
+      },
+      {
+        title: "Comprehensive Financial Viability & Capital Report",
+        format: "DOCX",
+        size: "4.6 MB",
+        description:
+          "Detailed ERA 104 financial report analyzing the €32,541 start-up CapEx (85% allocated to the 604-kit fleet), €77,500 blended equity/debt structure (including a 0% Funds For Good impact loan), break-even thresholds (350 customers in 2029), and seasonal cash-floor stress tests.",
+        fileUrl: "/projects/pack-and-collect/pack-and-collect-financial-plan-report.docx",
+      },
+      {
+        title: "Executive Financial Summary & Ratio Extract",
+        format: "DOCX",
+        size: "2.7 MB",
+        description:
+          "Concise 4-page investor and evaluation extract consolidating the 3-year financial statements, unit economics (€155.18 average revenue per student), and 35 core growth, profitability, break-even, and working-capital efficiency ratios.",
+        fileUrl: "/projects/pack-and-collect/pack-and-collect-executive-financial-summary.docx",
+      },
+      {
+        title: "Pitch Deck & Q&A Appendix",
+        format: "PPTX",
+        size: "819 KB",
+        description:
+          "35-slide presentation deck (16 core pitch slides + 19 data-backed Q&A backup slides) covering the student move-in problem, validation funnel, European competitor benchmarking, closed-loop operations, and 3-year financial trajectory.",
+        fileUrl: "/projects/pack-and-collect/pack-and-collect-pitch-deck.pptx",
+      },
+    ],
+  },
+  {
+    name: "Business Process Analysis",
+    group: "Operational Analytics & Systems",
+    area: "Operations",
+    blurb:
+      "Diagnosing problem fields, process bottlenecks, and operational inefficiencies across retail, hospitality, and manufacturing sectors using BPMN and factor mapping.",
   },
 ];
 
-// Optional banner srfsgsfdhown under a group title on the Projects page.
+// Optional banner shown under a group title on the Projects page.
 export const programs: Record<
   string,
   { title: string; code: string; ects: number; text: string }
 > = {
+  "Venture Design & Financial Modeling": {
+    title: "International Innovative Entrepreneurial Project",
+    code: "ERA 116 / 104",
+    ects: 0,
+    text: "End-to-end venture creation at Haute École EPHEC (Brussels), combining empirical market discovery, circular supply-chain design, and a 3-year hub.brussels financial plan.",
+  },
   "Operational Analytics & Systems": {
     title: "Business Process Analysis & Optimization",
     code: "BPA",
-    ects: 0, 
+    ects: 0,
     text: "An independent analytical portfolio examining operational workflows, financial risk exposure, and process reengineering across multiple business models.",
   },
 };
 
-// ── Library ─────────────────────────────────────────лтдлотдлтй─────────
+// ── Library ──────────────────────────────────────────────────
 export type Reading = {
   slug: string;
   title: string;
@@ -78,14 +149,16 @@ export type Reading = {
   theme: string;
   note: string;
   fileUrl?: string;
-  coverUrl?: string; // Optional: path to a cover image in /public
+  coverUrl?: string;
 };
 
 export const library: Reading[] = [
   {
     slug: "monetary-policy-inflation-crises",
-    title: "Monetary Policy, Inflation, and Crises: Evidence from History and Administrative Data",
-    author: "Gabriel Jiménez, Dmitry Kuvshinov, José-Luis Peydró, and Björn Richter",
+    title:
+      "Monetary Policy, Inflation, and Crises: Evidence from History and Administrative Data",
+    author:
+      "Gabriel Jiménez, Dmitry Kuvshinov, José-Luis Peydró, and Björn Richter",
     type: "Article",
     theme: "Monetary Policy & Financial Stability",
     note: "How prolonged rate cuts followed by rate hikes can fuel credit booms and increase banking crisis risk.",
@@ -93,23 +166,26 @@ export const library: Reading[] = [
   },
   {
     slug: "fourth-industrial-revolution-employability",
-    title: "Consequences and Challenges of the Fourth Industrial Revolution and the Impact on the Development of Employability Skills",
-    author: "Veronika Bikse, Liva Grinevica, Baiba Rivza, and Peteris Rivza",
+    title:
+      "Consequences and Challenges of the Fourth Industrial Revolution and the Impact on the Development of Employability Skills",
+    author:
+      "Veronika Bikse, Liva Grinevica, Baiba Rivza, and Peteris Rivza",
     type: "Article",
     theme: "Labor & Future of Work",
     note: "Why traditional degrees fall short and how university–business collaboration drives youth employability.",
     fileUrl: "/Industrial.pdf",
   },
-{
+  {
     slug: "eu-economic-security-governance",
-    title: "Economic Security and the Transformation of European Union Economic Governance: Industrial Policy, Competitiveness, and Strategic Resilience",
+    title:
+      "Economic Security and the Transformation of European Union Economic Governance: Industrial Policy, Competitiveness, and Strategic Resilience",
     author: "Radoslav Ivančík and Jiří Dušek",
     type: "Article",
     theme: "EU Policy & Macroeconomics",
     note: "In conditions of increasing geopolitical uncertainty, openness alone is no longer sufficient to ensure prosperity.",
     fileUrl: "/EconomicSecurity.pdf",
   },
-{
+  {
     slug: "industrial-economics",
     title: "Introduction to Industrial Organization",
     author: "Luis M. B. Cabral",
@@ -118,16 +194,17 @@ export const library: Reading[] = [
     note: "Amid shifting geopolitical landscapes, market openness alone is insufficient; understanding imperfect competition, strategic firm behavior, and the balance between antitrust, regulation, and industrial policy is essential to securing economic prosperity",
     fileUrl: "/Industrial_Economics.pdf",
   },
-{
+  {
     slug: "Is_there-a-fiscal-resource-curse",
-    title: "Is there a fiscal resource curse? Resource rents, fiscal capacity and political institutions in developing economies",
+    title:
+      "Is there a fiscal resource curse? Resource rents, fiscal capacity and political institutions in developing economies",
     author: "Tania Masi, Antonio Savoia, Kunal Sen",
     type: "Article",
     theme: "State Capacity & Public Finance",
     note: "Point-source resource rents reduce fiscal capacity in developing economies, but institutionalized constraints on the executive can neutralize this negative effect.",
     fileUrl: "/Is_there_a_fiscal resource_curse.pdf",
   },
-]; // EDIT: add what you actually read, and your own note
+];
 
 // ── Business cases ───────────────────────────────────────────
 export type Case = {
@@ -145,7 +222,8 @@ export const cases: Case[] = [
     slug: "tesla-vs-byd",
     type: "Market Strategy",
     title: "Tesla vs. BYD: China's EV Contest",
-    summary: "Analyzing competitive advantages and market share dynamics in the world's largest electric vehicle market.",
+    summary:
+      "Analyzing competitive advantages and market share dynamics in the world's largest electric vehicle market.",
     tags: ["Automotive", "Competitive Strategy", "EV"],
     fileUrl: "/BYD.pdf",
   },
@@ -153,7 +231,8 @@ export const cases: Case[] = [
     slug: "hatley-global-expansion",
     type: "Growth Strategy",
     title: "Hatley: Global Expansion",
-    summary: "Evaluating international growth strategies and post-Brexit adaptation for an apparel brand.",
+    summary:
+      "Evaluating international growth strategies and post-Brexit adaptation for an apparel brand.",
     tags: ["Retail", "Global Expansion", "E-commerce"],
     fileUrl: "/Hatley.pdf",
   },
@@ -161,7 +240,8 @@ export const cases: Case[] = [
     slug: "swissone-vs-toblerone",
     type: "Market Entry",
     title: "SwissOne",
-    summary: "Analyzing market entry and brand positioning in the highly consolidated Swiss chocolate industry.",
+    summary:
+      "Analyzing market entry and brand positioning in the highly consolidated Swiss chocolate industry.",
     tags: ["FMCG", "Brand Strategy", "Market Share"],
     fileUrl: "/SwissOne.pdf",
   },
@@ -169,18 +249,20 @@ export const cases: Case[] = [
     slug: "marlfield-house",
     type: "Operations & Succession",
     title: "Marlfield House Crossroads",
-    summary: "Navigating succession, digital transformation, and staff retention at a luxury historic hotel.",
+    summary:
+      "Navigating succession, digital transformation, and staff retention at a luxury historic hotel.",
     tags: ["Hospitality", "Digital Strategy", "Operations"],
-    fileUrl: "/MarlfieldHouse.pdf", 
+    fileUrl: "/MarlfieldHouse.pdf",
   },
   {
     slug: "Latam",
     type: "Market Entry & Strategy",
     title: "Arla Foods: Building a 'Milky Way' to Latin America",
-    summary: "Choosing an entry and growth strategy in LATAM for a Danish dairy cooperative, balancing premium and low-income consumers, local partnerships, and rapid market consolidation.",
+    summary:
+      "Choosing an entry and growth strategy in LATAM for a Danish dairy cooperative, balancing premium and low-income consumers, local partnerships, and rapid market consolidation.",
     tags: ["Market Entry", "Emerging Markets", "Strategy"],
     fileUrl: "/Latam.pdf",
-  }
+  },
 ];
 
 // ── Home page stats (computed from the data above) ───────────
