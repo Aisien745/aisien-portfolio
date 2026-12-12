@@ -60,12 +60,12 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "pack-and-collect",
-    name: "Pack & Collect — Circular Student Equipment Rental Venture",
+    name: "Pack & Collect",
     group: "Venture Design & Financial Modeling",
     area: "Strategy",
     code: "ERA 116 / 104",
     blurb:
-      "Circular e-commerce rental venture supplying reusable kitchen, bedroom, bathroom, and cleaning kits to international and Erasmus students in Brussels (SDG 11 & SDG 12). Validated through primary student research (n=35 survey, 12 interviews) and backed by a 3-year hub.brussels financial plan (+37% revenue growth, 92.9% gross margin, Year 1 EBITDA €13,564, −14-day cash conversion cycle, and Year 3 net break-even).",
+      "Circular household equipment rental venture for international students in Brussels, backed by empirical survey validation and a 3-year hub.brussels financial plan.",
     takeaway:
       "Capitalizing rental kits as fixed assets (0.7–1.2 rentals CapEx payback) paired with prepaid/split delivery payments generates a −14-day cash conversion cycle and zero-overdraft liquidity across all 36 months.",
     liveUrl: "https://pack-and-collect.vercel.app",
