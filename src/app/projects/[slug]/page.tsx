@@ -23,15 +23,9 @@ export default async function ProjectIndex({
 }) {
   const { slug } = await params;
   const chapters = getChapters(slug);
-
-  // If Markdown chapters exist, redirect to the first chapter
-  if (chapters.length > 0) {
-    redirect(`/projects/${slug}/${chapters[0].slug}`);
-  }
-
   const project = projects.find((p) => (p.slug ?? slugify(p.name)) === slug);
 
-  // If the project exists in content.ts with files or overview data, render its page
+  // 1. If the project has downloadable files or live demo metadata, render its page directly
   if (project && (project.files?.length || project.liveUrl || project.takeaway)) {
     return (
       <>
@@ -129,7 +123,12 @@ export default async function ProjectIndex({
     );
   }
 
-  // Fallback for projects without chapters or files yet
+  // 2. Otherwise, redirect chapter-based projects (e.g. Business Process Analysis) to Chapter 1
+  if (chapters.length > 0) {
+    redirect(`/projects/${slug}/${chapters[0].slug}`);
+  }
+
+  // 3. Fallback for projects without files or chapters yet
   return (
     <div className="mx-auto max-w-3xl px-6 py-24">
       <div className="border-l-4 border-bain bg-bain-tint p-8">
