@@ -113,6 +113,28 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "chevron-financial-analysis",
+    name: "Chevron (CVX) — Quarterly Financial & Peer Analysis",
+    group: "Corporate Finance & Equity Analysis",
+    area: "Analytics",
+    code: "SEC 10-Q / 10-K",
+    blurb:
+      "Five-quarter financial statement model (Q3 2025–Q3 2026), ratio diagnostics, and standardized peer benchmarking of Chevron against ExxonMobil, Shell, and BP.",
+    takeaway:
+      "Chevron's +180% YoY net profit jump ($9.9B in Q3 2026) was driven by Brent crude rising from $69 to $97/bbl rather than volume growth—making ROCE (3.90% quarterly) and working-capital efficiency (0.2% NWC/revenue) cleaner indicators of underlying quality than headline margins.",
+    files: [
+      {
+        title: "Chevron Financial Statements, Ratio Engine & Peer Benchmark Workbook",
+        format: "XLSX",
+        size: "59 KB",
+        description:
+          "7-tab Excel workbook containing quarterly Income Statement, Balance Sheet, and Cash Flow models (Q3 2025–Q3 2026), automated liquidity/profitability/CCC KPIs, 20-point SEC 10-Q/10-K diagnostic analysis, and a standardized peer comparison across Chevron, ExxonMobil, Shell, and BP.",
+        fileUrl:
+          "/projects/chevron-financial-analysis/cvx-quarterly-financial-analysis.xlsx",
+      },
+    ],
+  },
+  {
     name: "Business Process Analysis",
     group: "Operational Analytics & Systems",
     area: "Operations",
@@ -137,6 +159,12 @@ export const programs: Record<
     code: "BPA",
     ects: 0,
     text: "An independent analytical portfolio examining operational workflows, financial risk exposure, and process reengineering across multiple business models.",
+  },
+  "Corporate Finance & Equity Analysis": {
+    title: "Financial Statement Analysis & Peer Benchmarking",
+    code: "FIN / 10-Q",
+    ects: 0,
+    text: "Fundamental corporate finance models built directly from SEC 10-Q/10-K filings, decomposing commodity-price sensitivity, capital allocation, and cross-company ratio comparability.",
   },
 };
 
