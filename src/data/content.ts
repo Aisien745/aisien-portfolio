@@ -135,6 +135,28 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "shell-financial-analysis",
+    name: "Shell (SHEL) — Annual Financial & Peer Analysis",
+    group: "Corporate Finance & Equity Analysis",
+    area: "Analytics",
+    code: "SEC 20-F / 6-K",
+    blurb:
+      "Four-year financial statement model (FY 2022–FY 2025), ratio diagnostics, and standardized peer benchmarking of Shell against ExxonMobil, Chevron, and BP.",
+    takeaway:
+      "Shell's +10.8% YoY reported net profit gain ($17.8B in FY 2025) masked a −21.9% drop in adjusted earnings and operating cash flow once 2024's $7.4B one-off charges are stripped out—while leading peers in ROCE (12.0%) and self-funded shareholder payouts (93.5% of FCF) amid shrinking proved reserves (~8 years).",
+    files: [
+      {
+        title: "Shell Financial Statements, Ratio Engine & Peer Benchmark Workbook",
+        format: "XLSX",
+        size: "45 KB",
+        description:
+          "7-tab Excel workbook containing annual Income Statement, Balance Sheet, and Cash Flow models (FY 2022–FY 2025), automated liquidity/profitability/CCC KPIs, 20-point SEC 20-F/6-K diagnostic analysis, and a standardized peer comparison across Shell, ExxonMobil, Chevron, and BP.",
+        fileUrl:
+          "/projects/shell-financial-analysis/shel-annual-financial-analysis.xlsx",
+      },
+    ],
+  },
+  {
     name: "Business Process Analysis",
     group: "Operational Analytics & Systems",
     area: "Operations",
