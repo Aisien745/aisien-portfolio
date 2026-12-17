@@ -157,6 +157,28 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "mitsubishi-financial-analysis",
+    name: "Mitsubishi Corp. (8058.T) — Annual Financial & Peer Analysis",
+    group: "Corporate Finance & Equity Analysis",
+    area: "Analytics",
+    code: "TSE / IFRS",
+    blurb:
+      "Four-year financial statement model (FY Mar 2023–FY Mar 2026), ratio diagnostics, and standardized IFRS peer benchmarking against Mitsui & Co., ITOCHU, and Marubeni.",
+    takeaway:
+      "Mitsubishi's −15.8% YoY drop in reported net profit masked +3.2% growth in adjusted earnings and +6.5% underlying OCF once FY Mar 2025's JPY 268.8B one-offs and the Lawson deconsolidation are stripped out—yet debt-funded payouts (123.9% of FCF) left it with the peer group's lowest ROCE (7.5%) and longest cash cycle (63.9 days).",
+    files: [
+      {
+        title: "Mitsubishi Corp. Financial Statements, Ratio Engine & Peer Benchmark Workbook",
+        format: "XLSX",
+        size: "58 KB",
+        description:
+          "7-tab Excel workbook containing annual Income Statement, Balance Sheet, and Cash Flow models (FY Mar 2023–FY Mar 2026), automated liquidity/profitability/CCC KPIs, 20-point IFRS diagnostic analysis, and a standardized peer comparison across Mitsubishi, Mitsui & Co., ITOCHU, and Marubeni.",
+        fileUrl:
+          "/projects/mitsubishi-financial-analysis/8058t-annual-financial-analysis.xlsx",
+      },
+    ],
+  },
+  {
     name: "Business Process Analysis",
     group: "Operational Analytics & Systems",
     area: "Operations",
