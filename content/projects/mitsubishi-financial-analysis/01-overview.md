@@ -4,9 +4,19 @@ Mitsubishi Corporation (TSE: **8058.T**) looks deceptively weak on headline oper
 
 At the same time, shareholder payouts reached **JPY 1.41T** (**123.9% of free cash flow**), forcing net debt (excl. leases) up **+27.6%** to **JPY 3.89T**. Across Japan's four major *sogo shosha* trading houses—**Mitsubishi, Mitsui & Co., ITOCHU, and Marubeni**—Mitsubishi holds the largest balance sheet (**JPY 24.15T** in assets) but posts the **lowest ROCE (7.5%)**, **longest cash conversion cycle (63.9 days)**, and **highest payout-to-OCF ratio (94.5%)**.
 
-* **Model Scope:** Four-year annual statements (**FY Mar 2023–FY Mar 2026**), 20-point fundamental diagnostic, and standardized 4-peer IFRS comparison.
-* **Key Comparability Event:** In **August 2024**, the **Lawson** convenience store chain left consolidated group accounts after moving to a 50% equity-method stake—distorting YoY revenue, gross profit, and SG&A comparisons against the 4.5 months Lawson remained consolidated in FY Mar 2025.
-* **Deliverable:** Full 7-tab Excel workbook (`Income Statement`, `Balance Sheet`, `Cash Flow`, `1. Key Ratios`, `2. Ratio Questions`, `3. Mitsubishi Analysis`, `4. Company Comparison`) available via the download link below.
+- **Model Scope:** Four-year annual statements (**FY Mar 2023–FY Mar 2026**), 20-point fundamental diagnostic, and standardized 4-peer IFRS comparison.
+- **Key Comparability Event:** In **August 2024**, the **Lawson** convenience store chain left consolidated group accounts after moving to a 50% equity-method stake—distorting YoY revenue, gross profit, and SG&A comparisons against the 4.5 months Lawson remained consolidated in FY Mar 2025.
+- **Deliverable:** Full 7-tab Excel workbook (`Income Statement`, `Balance Sheet`, `Cash Flow`, `1. Key Ratios`, `2. Ratio Questions`, `3. Mitsubishi Analysis`, `4. Company Comparison`) available in the **Download Complete Excel Workbook** section below.
+
+---
+
+## Downloads
+
+### 1. Download Complete Excel Workbook
+
+**[Mitsubishi Corporation Financial Analysis & Peer Comparison Workbook](/projects/mitsubishi-financial-analysis/8058t-annual-financial-analysis.xlsx)** *(XLSX · 58 KB)*
+
+Includes seven linked sheets: Income Statement, Balance Sheet, and Cash Flow (FY Mar 2023–FY Mar 2026), Key Ratios (liquidity, debt ratio, YoY growth, margins, ROA/ROE/ROCE, and Cash Conversion Cycle), Ratio Questions (ROCE vs. leverage-inflated ROE and liquidity/solvency mechanics), Mitsubishi Analysis (20 diagnostic questions sourced to Mitsubishi Corporation's earnings release, annual securities report, and Yahoo Finance), and Company Comparison (standardized FY Mar 2026 IFRS peer benchmark across Mitsubishi, Mitsui & Co., ITOCHU, and Marubeni).
 
 ---
 
@@ -45,8 +55,8 @@ At the same time, shareholder payouts reached **JPY 1.41T** (**123.9% of free ca
 Operating profit rose **+12.8%** to **JPY 418.6B** on a razor-thin **2.2% margin**, yet net profit (**JPY 800.5B**) came in at **nearly double operating profit**. Most of Mitsubishi's earnings arrive **below the operating line** through equity-method affiliates (**JPY 467.9B** share of profit from Lawson, Mitsubishi Motors, and Chilean copper mines) plus **JPY 326.7B** in dividends and interest received. Because affiliate earnings are already taxed at the associate level, Mitsubishi's effective tax rate stood at just **16.4%** (down from 22.8%).
 
 ### 2. The Lawson Deconsolidation Distorts Every Margin Line
-* **Gross Profit Illusion:** Reported gross profit dropped **−JPY 181.3B (−9.9%)**, but the Smart-Life Creation segment (which held Lawson until August 2024) alone fell **−JPY 305.0B (−56.6%)**. Excluding that segment, gross profit grew **+9.5%**, lifted by improved contract terms on the Golden Pass LNG project in Infrastructure.
-* **Fake OpEx "Savings":** SG&A fell **−JPY 228.8B (−15.6%)**, driven by buildings/equipment (**−45.9%**) and advertising (**−33.4%**) exiting with thousands of convenience stores—not organic cost cuts. Freight and storage rose **+3.4%**, and parent-company average pay rose **3.9%**.
+- **Gross Profit Illusion:** Reported gross profit dropped **−JPY 181.3B (−9.9%)**, but the Smart-Life Creation segment (which held Lawson until August 2024) alone fell **−JPY 305.0B (−56.6%)**. Excluding that segment, gross profit grew **+9.5%**, lifted by improved contract terms on the Golden Pass LNG project in Infrastructure.
+- **Fake OpEx "Savings":** SG&A fell **−JPY 228.8B (−15.6%)**, driven by buildings/equipment (**−45.9%**) and advertising (**−33.4%**) exiting with thousands of convenience stores—not organic cost cuts. Freight and storage rose **+3.4%**, and parent-company average pay rose **3.9%**.
 
 ### 3. Headline Profit Fell 15.8%, Core Operations Improved
 Reported net profit reflects a **JPY 172.0B** swing in one-off items: FY Mar 2025 included **JPY 268.8B** of net one-offs (Lawson revaluation gain of JPY 123B and Australian coal divestments of JPY 93B), versus **JPY 96.8B** in FY Mar 2026. Stripping these out shows modest underlying expansion (**+3.2%** adjusted net profit; **+6.5%** underlying OCF), making the headline decline a base-effect artifact.
@@ -55,9 +65,9 @@ Reported net profit reflects a **JPY 172.0B** swing in one-off items: FY Mar 202
 Mitsubishi earned **JPY 800.5B** and generated **JPY 1,137.1B** in FCF, yet returned **JPY 1,408.7B** (**JPY 406.0B** dividends + **JPY 1,002.7B** buybacks—missing from Yahoo Finance's cash flow feed and added from company filings). Total equity still edged up **+0.8%** only because FX translation (**+JPY 516B** from a weaker yen) and rising market values of listed stakes (**+JPY 263B**) absorbed the payout shortfall, while **equity per share jumped +9.5%** on an **8.0%** share-count reduction. Cash rose **+JPY 304.8B** to **JPY 1.84T** primarily via net long-term debt issuance (**+JPY 896.6B**).
 
 ### 5. Balance Sheet Composition & Working-Capital Nuances
-* **Three Roles in 66% of Assets:** Investments in other companies (**31.2%**), PP&E incl. leases (**17.5%**), and trade/other receivables (**17.3%**) represent Mitsubishi's core functions as investor, producer, and trade financier. Intangibles represent only **3.8%** (**JPY 913.4B**), led by Eneco-related goodwill (**JPY 337.4B**) and a **+58.0%** jump in aquaculture licenses from Cermaq's December 2025 acquisition of three Grieg Seafood salmon farms.
-* **Inventory Spike Explained:** Inventory climbed **+21.1%** and DOH rose from **41.0 to 48.2 days** (+7.3 days), yet core trading stock stayed flat (**+0.2%**). Two items accounted for the entire jump: mark-to-market trading metals (**+49.1%**) and biological assets/farmed salmon (**+70.6%**) from the Cermaq deal.
-* **Portfolio Recycling:** Total investments paid reached **JPY 944.9B**, partially offset by **JPY 463.3B** of asset divestments. Post-year-end, Mitsubishi completed its largest acquisition ever—US shale producer **Aethon** (**USD 5.2B** plus **USD 2.3B** debt, July 2026)—and announced another buyback of up to **JPY 1T** alongside a **+74%** half-year net profit rebound (to JPY 620B through September 2026).
+- **Three Roles in 66% of Assets:** Investments in other companies (**31.2%**), PP&E incl. leases (**17.5%**), and trade/other receivables (**17.3%**) represent Mitsubishi's core functions as investor, producer, and trade financier. Intangibles represent only **3.8%** (**JPY 913.4B**), led by Eneco-related goodwill (**JPY 337.4B**) and a **+58.0%** jump in aquaculture licenses from Cermaq's December 2025 acquisition of three Grieg Seafood salmon farms.
+- **Inventory Spike Explained:** Inventory climbed **+21.1%** and DOH rose from **41.0 to 48.2 days** (+7.3 days), yet core trading stock stayed flat (**+0.2%**). Two items accounted for the entire jump: mark-to-market trading metals (**+49.1%**) and biological assets/farmed salmon (**+70.6%**) from the Cermaq deal.
+- **Portfolio Recycling:** Total investments paid reached **JPY 944.9B**, partially offset by **JPY 463.3B** of asset divestments. Post-year-end, Mitsubishi completed its largest acquisition ever—US shale producer **Aethon** (**USD 5.2B** plus **USD 2.3B** debt, July 2026)—and announced another buyback of up to **JPY 1T** alongside a **+74%** half-year net profit rebound (to JPY 620B through September 2026).
 
 ---
 
@@ -85,22 +95,22 @@ Mitsubishi earned **JPY 800.5B** and generated **JPY 1,137.1B** in FCF, yet retu
 | Cash Conversion Cycle (CCC) | 63.9 d | **38.3 d** | 49.3 d | 62.5 d | 53.5 d |
 
 ### Peer Verdicts & Capital-Allocation Takeaways
-* **Strongest Investment Profile — ITOCHU:** Leads on operating margin (**4.7%**), ROA (**5.4%**), ROE (**13.7%**), ROCE (**10.9%**), capital turnover (**1.24x**), and interest cover (**12.4x**), with ~85% of core profit coming from non-resource businesses (including consolidated FamilyMart at a 16.7% gross margin vs. Mitsubishi's 8.7%). Retains headroom with payouts at just **40.0%** of OCF.
-* **Tightest Working Capital — Mitsui & Co.:** Posts the shortest CCC (**38.3 days**) via fastest DOH (31.3) and DSO (61.1) without stretching suppliers (54.1 DPO)—though it carries marginally higher financial risk (6.7x interest cover, negative FCF due to heavy Rhodes Ridge iron ore CapEx).
-* **Improvement Priority — Mitsubishi:** Lowest returns across the board alongside the highest payout drain (**94.5%** of OCF). Selling **JPY 1T** of low-yielding assets (~3% return) to retire debt lowers debt/equity from **60.9% to 50.3%** and lifts ROCE from **7.5% to 7.8%**; tightening DSO from 80.8 days to the **73.3-day** peer average releases **JPY 389B**; capping payouts at the **57.8%** peer average preserves **JPY 548B/year** organically.
+- **Strongest Investment Profile — ITOCHU:** Leads on operating margin (**4.7%**), ROA (**5.4%**), ROE (**13.7%**), ROCE (**10.9%**), capital turnover (**1.24x**), and interest cover (**12.4x**), with ~85% of core profit coming from non-resource businesses (including consolidated FamilyMart at a 16.7% gross margin vs. Mitsubishi's 8.7%). Retains headroom with payouts at just **40.0%** of OCF.
+- **Tightest Working Capital — Mitsui & Co.:** Posts the shortest CCC (**38.3 days**) via fastest DOH (31.3) and DSO (61.1) without stretching suppliers (54.1 DPO)—though it carries marginally higher financial risk (6.7x interest cover, negative FCF due to heavy Rhodes Ridge iron ore CapEx).
+- **Improvement Priority — Mitsubishi:** Lowest returns across the board alongside the highest payout drain (**94.5%** of OCF). Selling **JPY 1T** of low-yielding assets (~3% return) to retire debt lowers debt/equity from **60.9% to 50.3%** and lifts ROCE from **7.5% to 7.8%**; tightening DSO from 80.8 days to the **73.3-day** peer average releases **JPY 389B**; capping payouts at the **57.8%** peer average preserves **JPY 548B/year** organically.
 
 ---
 
 ## Key Downside Risks & Sensitivities
 
-* **Commodity Price Exposure:** A **USD 100/t** move in copper shifts annual profit by **JPY 2.6B**; a **USD 1/bbl** move in oil shifts profit by **JPY 2.4B**. Management embedded a **JPY 30B** buffer in forecasts for Middle East supply/delivery disruptions.
-* **Yen Appreciation:** Every **JPY 1** strengthening against the US dollar trims annual profit by roughly **JPY 5B** and threatens to reverse the **JPY 516B** FX equity boost booked in FY Mar 2026.
-* **Capital-Allocation & Impairment Risk:** Following **JPY 52B** in offshore wind write-downs (FY Mar 2025) and **JPY 36B** on Mitsubishi Motors (FY Mar 2026), the record **Aethon** deal concentrates execution and US natural-gas price risk at the peak of the buyback cycle.
+- **Commodity Price Exposure:** A **USD 100/t** move in copper shifts annual profit by **JPY 2.6B**; a **USD 1/bbl** move in oil shifts profit by **JPY 2.4B**. Management embedded a **JPY 30B** buffer in forecasts for Middle East supply/delivery disruptions.
+- **Yen Appreciation:** Every **JPY 1** strengthening against the US dollar trims annual profit by roughly **JPY 5B** and threatens to reverse the **JPY 516B** FX equity boost booked in FY Mar 2026.
+- **Capital-Allocation & Impairment Risk:** Following **JPY 52B** in offshore wind write-downs (FY Mar 2025) and **JPY 36B** on Mitsubishi Motors (FY Mar 2026), the record **Aethon** deal concentrates execution and US natural-gas price risk at the peak of the buyback cycle.
 
 ---
 
 ## Key Primary Sources
-* Mitsubishi Corporation FY2025 Earnings Release, Presentation & Annual Securities Report (year ended 31 March 2026) and H1 FY2026 Results (to September 2026)
-* Aethon Acquisition Completion Press Release (July 2026)
-* Peer FY2026 Filings: Mitsui & Co., ITOCHU Financial Information Report 2026, and Marubeni FY2026 Release
-* Three-statement historical baseline: Yahoo Finance (`8058.T`)
+- Mitsubishi Corporation FY2025 Earnings Release, Presentation & Annual Securities Report (year ended 31 March 2026) and H1 FY2026 Results (to September 2026)
+- Aethon Acquisition Completion Press Release (July 2026)
+- Peer FY2026 Filings: Mitsui & Co., ITOCHU Financial Information Report 2026, and Marubeni FY2026 Release
+- Three-statement historical baseline: Yahoo Finance (`8058.T`)
