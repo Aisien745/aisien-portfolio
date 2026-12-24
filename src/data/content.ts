@@ -179,6 +179,29 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "toyota-financial-analysis", // lowercase, hyphens, no spaces
+    name: "Toyota (TM) — Annual Financial & Peer Analysis",
+    group: "Corporate Finance & Equity Analysis", // must match a key in `programs` to show its banner
+    area: "Analytics", // strictly: "Analytics" | "Engineering" | "Management" | "Strategy" | "Operations"
+    code: "SEC 20-F / IFRS", // optional
+    blurb:
+      "One-to-two sentence overview of the model, time window, and peer group.",
+    takeaway:
+      "Optional headline finding or insight highlighted on the card.",
+    // liveUrl: "https://your-site.vercel.app", // optional
+    files: [
+      {
+        title: "Toyota Financial Statements, Ratio Engine & Peer Benchmark Workbook",
+        format: "XLSX", // strictly: "DOCX" | "XLSX" | "PPTX" | "PDF"
+        size: "52 KB",
+        description:
+          "Short summary of what tabs, periods, ratios, and peers are inside the workbook.",
+        fileUrl:
+          "/projects/toyota-financial-analysis/tm-annual-financial-analysis.xlsx",
+      },
+    ],
+  },
+  {
     name: "Business Process Analysis",
     group: "Operational Analytics & Systems",
     area: "Operations",
